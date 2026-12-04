@@ -21,6 +21,7 @@ services:
       - ${HOME}/.config/gh:${HOME}/.config/gh:ro
       # What is installed here rather than built in ~/dev: Linux-only, kept across rebuilds.
       - cargo-registry:${HOME}/.cargo/registry
+      - m2-repository:${HOME}/.m2
       - prefix:/opt/arcus
       - arcusdb-prefix:/opt/arcusdb
     environment:
@@ -32,5 +33,6 @@ services:
 
 volumes:
   cargo-registry:
+  m2-repository:
   prefix:
   arcusdb-prefix:

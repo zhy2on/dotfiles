@@ -8,7 +8,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         build-essential autoconf automake libtool pkg-config perl \
         clang libclang-dev \
         cmake librocksdb-dev protobuf-compiler libprotobuf-dev libprotoc-dev \
-        openjdk-17-jdk-headless \
+        openjdk-17-jdk-headless maven \
         git gh curl ca-certificates netcat-openbsd \
         gdb vim less sudo trash-cli bash-completion net-tools \
     && rm -rf /var/lib/apt/lists/*
@@ -25,7 +25,7 @@ RUN mkdir -p "$(dirname "$HOST_HOME")" \
 USER dev
 RUN curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal \
         --component clippy,rustfmt,rust-src \
-    && mkdir -p "$HOST_HOME/.cargo/registry" "$HOST_HOME/.config"
+    && mkdir -p "$HOST_HOME/.cargo/registry" "$HOST_HOME/.m2" "$HOST_HOME/.config"
 ENV PATH=$HOST_HOME/.cargo/bin:$PATH
 
 # Git as on the Mac, by its own ~/.gitconfig: a link into ~/.dotfiles/git (mounted), with the ignore
