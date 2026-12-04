@@ -13,6 +13,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         gdb vim less sudo trash-cli bash-completion net-tools \
     && rm -rf /var/lib/apt/lists/*
 
+# Old Maven plugins (javadoc in ZooKeeper 3.5) find JDK tools by JAVA_HOME, not by PATH. Ubuntu
+# names the JDK folder by the same arch names as Docker's TARGETARCH (amd64, arm64).
+ARG TARGETARCH
+ENV JAVA_HOME=/usr/lib/jvm/java-17-openjdk-${TARGETARCH}
+
 # Ubuntu 26.04 ships a user `ubuntu` with uid 1000; use it as `dev`, at home where the Mac user is,
 # so that `cd` and ~ go where they do on the Mac. Only some of the Mac's home is mounted there; the
 # rest of it (.bashrc, .cargo, ...) is this machine's own.
