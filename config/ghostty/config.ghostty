@@ -1,0 +1,25 @@
+# 영문: JetBrains Mono, 한글: D2Coding
+font-family = "JetBrains Mono"
+font-family = "D2Coding"
+font-codepoint-map = U+1100-U+11FF,U+3130-U+318F,U+AC00-U+D7A3=D2Coding
+font-size = 14
+
+# 줄 간격 (긴 한글 답변 가독성)
+adjust-cell-height = 15%
+
+# 창 여백
+window-padding-x = 8
+window-padding-y = 6
+
+# 창 사이즈
+window-width = 110
+window-height = 25
+
+working-directory = ~/dev
+window-save-state = never
+
+clipboard-paste-protection = false
+
+shell-integration-features = ssh-terminfo,ssh-env
+
+background-blur-radius = 90

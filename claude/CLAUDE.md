@@ -16,7 +16,8 @@
 
 ## dotfiles
 
-- dotfiles는 `~/.dotfiles`(public 레포 `dotfiles`)에 고정한다. `~/.gitconfig`, `~/.gitignore_global`, `~/.claude/CLAUDE.md`, `~/.local/bin/{cmv,lx}`는 그쪽을 가리키는 symlink다.
+- dotfiles는 `~/.dotfiles`(public 레포 `dotfiles`)에 고정한다. `~/.gitconfig`, `~/.gitignore_global`, `~/.claude/CLAUDE.md`, `~/.local/bin/{cmv,lx}`, `~/.config/{tmux,ghostty,nvim}`은 그쪽을 가리키는 symlink다.
+- `~/.config/<도구>` 설정은 `~/.dotfiles/config/<도구>`에 두고 폴더째 symlink한다. 홈 바로 아래 설정(git 등)은 도구 이름 폴더에 둔다.
 
 ## 도구
 
