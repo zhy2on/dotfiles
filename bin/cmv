@@ -27,7 +27,7 @@ encode() { printf '%s' "$1" | sed 's/[^a-zA-Z0-9]/-/g'; }
 
 # The Claude sessions running in `$1` or under it, one "pid N: cwd" per line.
 open_sessions() {
-    lsof -a -c claude -d cwd -Fpcn 2>/dev/null | awk -v old="$1" '
+    { lsof -a -c claude -d cwd -Fpcn 2>/dev/null || true; } | awk -v old="$1" '
         /^p/ { pid = substr($0, 2) }
         /^c/ { cmd = substr($0, 2) }
         /^n/ { cwd = substr($0, 2)
