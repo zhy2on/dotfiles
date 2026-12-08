@@ -11,6 +11,7 @@ code --install-extension github.github-vscode-theme
 # ── Git ─────────────────────────────────────────────────────────────
 code --install-extension donjayamanne.githistory
 code --install-extension eamodio.gitlens
+code --install-extension jj-view.jj-view
 code --install-extension mhutchie.git-graph
 
 # ── C/C++ ───────────────────────────────────────────────────────────

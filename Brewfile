@@ -16,6 +16,8 @@ brew "gcc"
 brew "gh"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
+# Git-compatible distributed version control system
+brew "jj"
 # Asynchronous event library
 brew "libevent"
 # Generic library support script
